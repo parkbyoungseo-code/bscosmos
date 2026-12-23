@@ -1,0 +1,12 @@
+name = "crimson-wind-19a9"
+compatibility_date = "2026-12-23"
+workers_dev = true
+
+# Preserve the existing two production Custom Domains.
+routes = [
+  { pattern = "bscosmos.com", custom_domain = true },
+  { pattern = "www.bscosmos.com", custom_domain = true }
+]
+
+[assets]
+directory = "./public"
