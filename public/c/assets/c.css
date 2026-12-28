@@ -430,7 +430,7 @@ a:focus-visible,summary:focus-visible{outline:2px solid var(--bronze);outline-of
 /* ---------- floating A/B switch chip ---------- */
 .ab-chip{
   position:fixed;right:20px;bottom:20px;z-index:120;
-  display:inline-flex;align-items:center;
+  display:inline-flex;align-items:center;white-space:nowrap;
   padding:4px;
   background:rgba(12,21,20,.82);
   -webkit-backdrop-filter:blur(14px) saturate(1.1);
@@ -439,6 +439,7 @@ a:focus-visible,summary:focus-visible{outline:2px solid var(--bronze);outline-of
   border-radius:999px;
   box-shadow:0 10px 26px rgba(0,0,0,.42);
   font-size:11.5px;line-height:1;letter-spacing:.02em;
+  max-width:calc(100vw - 24px);
 }
 .ab-chip .cur{
   display:inline-flex;align-items:center;gap:6px;
@@ -525,9 +526,10 @@ a:focus-visible,summary:focus-visible{outline:2px solid var(--bronze);outline-of
   .exp-row strong{font-size:17px}
   .contact-email{font-size:19px}
   .exp-list{padding-top:0}
-  .ab-chip{right:10px;bottom:10px;font-size:10.5px}
-  .ab-chip .cur{padding:6px 8px 6px 9px}
-  .ab-chip a{padding:6px 9px 6px 8px;gap:4px}
+  .ab-chip{right:10px;bottom:10px;font-size:10px;letter-spacing:.01em}
+  .ab-chip .cur{padding:6px 7px 6px 8px;gap:4px}
+  .ab-chip a{padding:6px 8px 6px 7px;gap:3px}
+  .ab-chip a span{font-size:11px}
 }
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}

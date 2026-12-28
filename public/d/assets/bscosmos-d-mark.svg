@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="bscosmos">
+  <title>bscosmos</title>
+  <g transform="translate(50 50) scale(0.149351)" fill="#1F1E1C">
+    <path d="M 0 -56 C -1 -48 -78 -155 0 -276 C 78 -155 1 -48 0 -56 Z" transform="rotate(0)"/>
+    <path d="M 0 -56 C -1.05 -46.84 -81.59 -169.4 0 -308 C 81.59 -169.4 1.05 -46.84 0 -56 Z" transform="rotate(45)"/>
+    <path d="M 0 -56 C -1 -48 -78 -155 0 -276 C 78 -155 1 -48 0 -56 Z" transform="rotate(90)"/>
+    <path d="M 0 -56 C -1 -48 -78 -155 0 -276 C 78 -155 1 -48 0 -56 Z" transform="rotate(135)"/>
+    <path d="M 0 -56 C -1 -48 -78 -155 0 -276 C 78 -155 1 -48 0 -56 Z" transform="rotate(180)"/>
+    <path d="M 0 -56 C -1 -48 -78 -155 0 -276 C 78 -155 1 -48 0 -56 Z" transform="rotate(225)"/>
+    <path d="M 0 -56 C -1 -48 -78 -155 0 -276 C 78 -155 1 -48 0 -56 Z" transform="rotate(270)"/>
+    <path d="M 0 -56 C -1 -48 -78 -155 0 -276 C 78 -155 1 -48 0 -56 Z" transform="rotate(315)"/>
+  </g>
+  <circle cx="50" cy="50" r="4.779" fill="#9B7B52"/>
+</svg>
