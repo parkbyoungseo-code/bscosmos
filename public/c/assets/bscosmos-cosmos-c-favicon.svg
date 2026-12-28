@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="bscosmos">
+  <title>bscosmos</title>
+  <rect width="64" height="64" rx="14" fill="#101A19"/>
+  <g transform="translate(32.0 32.0) scale(0.105)" fill="none" stroke="#E9E2D5" stroke-width="26" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M 0 -58 C -22 -118, -28 -182, 0 -212 C 28 -182, 22 -118, 0 -58 Z" transform="rotate(0)"/>
+      <path d="M 0 -58 C -22 -118, -28 -182, 0 -212 C 28 -182, 22 -118, 0 -58 Z" transform="rotate(45)"/>
+      <path d="M 0 -58 C -22 -118, -28 -182, 0 -212 C 28 -182, 22 -118, 0 -58 Z" transform="rotate(90)"/>
+      <path d="M 0 -58 C -22 -118, -28 -182, 0 -212 C 28 -182, 22 -118, 0 -58 Z" transform="rotate(135)"/>
+      <path d="M 0 -58 C -22 -118, -28 -182, 0 -212 C 28 -182, 22 -118, 0 -58 Z" transform="rotate(180)"/>
+      <path d="M 0 -58 C -22 -118, -28 -182, 0 -212 C 28 -182, 22 -118, 0 -58 Z" transform="rotate(225)"/>
+      <path d="M 0 -58 C -22 -118, -28 -182, 0 -212 C 28 -182, 22 -118, 0 -58 Z" transform="rotate(270)"/>
+      <path d="M 0 -58 C -22 -118, -28 -182, 0 -212 C 28 -182, 22 -118, 0 -58 Z" transform="rotate(315)"/>
+    <circle r="60" fill="#C2A378" stroke="none"/>
+  </g>
+</svg>
