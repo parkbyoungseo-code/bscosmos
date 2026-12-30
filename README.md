@@ -8,12 +8,12 @@
 | --- | --- | --- |
 | `/` (`public/index.html` + `public/assets/`) | **D안 (메인)** — 우상향 비대칭 8잎 코스모스 + Lora 워드마크, 미네랄 브론즈·지구본 레이아웃 | 검색 노출(`index, follow`), canonical `https://www.bscosmos.com/` |
 | `/a/` (`public/a/`) | A안 보존 (기존 루트 디자인) | `noindex, follow` 아카이브 |
-| `/b/` (`public/b/`) | B안 보존 | `noindex, follow` 아카이브 |
 | `/c/` (`public/c/`) | C안 보존 | `noindex, follow` 아카이브 |
 | `/d/` (`public/d/`) | D안 (기존 공유 링크 유지용, 메인과 동일 디자인) | `noindex, follow` 아카이브 |
 
 - 각 페이지는 자기 폴더의 `assets/`만 상대 경로로 참조합니다. 페이지를 옮길 때는 `index.html`과 `assets/`를 함께 옮기세요.
-- 하단 4방향 전환 칩은 다섯 페이지 모두 같은 규칙입니다: 현재 페이지 활성 표시 + 나머지 페이지 링크(`/`, `/a/`, `/b/`, `/c/`).
+- B안은 2026-12-30부터 비활성화(라이브 `/b/` 404)했고, 소스는 `public/` 밖 `archive/b/`에 그대로 보관합니다. 다시 노출하려면 `archive/b`를 `public/b`로 되돌리면 됩니다.
+- 하단 A/B/C/D 전환 칩은 제거했습니다.
 
 ## 운영
 - 운영 주소: https://www.bscosmos.com/ 및 https://bscosmos.com/
