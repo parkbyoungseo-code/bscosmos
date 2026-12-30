@@ -80,7 +80,7 @@ a:focus-visible,summary:focus-visible{outline:2px solid var(--bronze);outline-of
 }
 .head-inner{height:88px;display:flex;align-items:center;gap:30px}
 .brand{display:inline-flex;align-items:center;flex-shrink:0}
-.brand img{width:176px;height:auto}
+.brand img{width:186px;height:auto}
 .nav{margin-left:auto;margin-right:52px;display:flex;align-items:center;gap:40px}
 .nav a{
   position:relative;padding:6px 0;
@@ -431,7 +431,7 @@ a:focus-visible,summary:focus-visible{outline:2px solid var(--bronze);outline-of
 .ring-b{left:50%;top:50%;width:1240px;height:1240px;border:1px solid rgba(197,169,126,.09);
   transform:translate(-50%,-50%) rotate(16deg) scaleY(.28)}
 .contact-inner{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center}
-.contact-brand{width:min(380px,82%);height:auto;margin:0 auto 36px;opacity:.96}
+.contact-brand{width:min(401px,82%);height:auto;margin:0 auto 36px;opacity:.96}
 .contact h2{
   margin:22px 0 22px;
   font-family:var(--ko);font-weight:300;
@@ -460,7 +460,7 @@ a:focus-visible,summary:focus-visible{outline:2px solid var(--bronze);outline-of
 /* ---------- footer ---------- */
 .foot{background:var(--charcoal-deep);border-top:1px solid rgba(234,230,223,.09);color:#9C9488}
 .foot .wrap{display:flex;align-items:center;justify-content:space-between;gap:22px;padding:28px 0;flex-wrap:wrap}
-.foot img{width:140px;height:auto;opacity:.92}
+.foot img{width:148px;height:auto;opacity:.92}
 .foot p{margin:0;font-family:var(--en);font-size:12.5px;letter-spacing:.05em}
 .foot span{font-family:var(--en);font-size:11.5px;letter-spacing:.06em;color:#7E766A}
 
@@ -504,7 +504,7 @@ a:focus-visible,summary:focus-visible{outline:2px solid var(--bronze);outline-of
   .letstalk{margin-left:auto}
   .mnav{display:block}
   .head-inner{height:78px;gap:16px}
-  .brand img{width:156px}
+  .brand img{width:165px}
 
   .hero-grid{grid-template-columns:1fr;gap:2px;min-height:0;padding-top:42px}
   .hero-globe{justify-self:center;width:min(88%,440px);margin-top:6px}
@@ -532,13 +532,13 @@ a:focus-visible,summary:focus-visible{outline:2px solid var(--bronze);outline-of
   .step:nth-child(even){padding-left:24px;padding-right:0;border-left:1px solid var(--line)}
   .step-glyph{margin:22px 0 22px}
 
-  .contact-brand{width:min(310px,84%)}
+  .contact-brand{width:min(327px,84%)}
   .foot .wrap{flex-direction:column;justify-content:center;text-align:center;gap:12px;padding:26px 0}
 }
 @media (max-width:600px){
   :root{--gutter:22px}
   body{font-size:14.5px}
-  .brand img{width:144px}
+  .brand img{width:152px}
   .letstalk{font-size:13.5px}
   .mnav summary{font-size:11.5px}
   .hero-grid{padding-top:34px}
